@@ -1,0 +1,225 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+/* body{} */
+
+header{
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* border-bottom: 1px solid rgb(7, 3, 229); */
+  /* box-shadow: 20px 20px 20px 20px rgba(0, 0, 0, 0.8); */
+  box-shadow: 0px -5px 19.1px -1px rgba(0, 0, 0, 0.25);
+  z-index: 0;
+}
+
+header .logoAndInput{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header .logoAndInput .search-box input{
+  width: 280px;
+  height: 35px;
+  font-size: 14px;
+  border-radius: 28px;
+  /* padding-top: 8px ; */
+  /* padding-bottom: 8px ; */
+  padding-left: 10px;
+  padding-right: 10px;
+  background-color: #EDECF1;
+  border: none;
+}
+
+header .logoAndInput .search-box input:hover{
+  background-color: #E4E6E9;
+}
+
+header .logoAndInput .search-box input:focus{
+   border: none;
+   outline: none;
+}
+
+nav{
+  padding-right: 290px;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.profilePic{
+  width: 40px;
+  height: 40px;
+  border-radius: 50px;
+}
+
+.leftAside{
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  /* gap: 15px; */
+  padding-top: 40px;
+  padding-left: 22px;
+  background-color: rgb(255, 255, 255);
+  width: 25%;
+  height: 800px;
+  box-shadow: -6px 4px 21px -2px rgba(0, 0, 0, 0.25);
+
+}
+
+.leftAside .left-cont{
+  padding: 8px;
+  display: flex;
+  align-items:center;
+  gap: 10px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+}
+
+.leftAside .left-cont:hover{
+    background-color: #E4E6E9;
+
+}
+
+.leftAside .left-cont img{
+  width: 35px;
+  height: 37px;
+}
+.middleContent{
+  display: flex;
+  align-items:flex-start;
+  justify-content: space-between;
+}
+
+.RightAside{
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  /* gap: 15px; */
+  padding-top: 40px;
+  padding-left: 22px;
+  background-color: rgb(255, 255, 255);
+  width: 25%;
+  height: 800px;
+  box-shadow: 6px 4px 21px -2px rgba(0, 0, 0, 0.25);
+
+}
+
+.RightAside .Right-cont{
+  padding: 8px;
+    display: flex;
+  align-items:center;
+  gap: 10px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.RightAside .Right-cont:hover{
+  background-color: #E4E6E9;
+
+}
+
+.RightAside  h5{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: rgba(115, 118, 123, 1);
+}
+
+.RightAside .Right-cont img{
+    width: 35px;
+  height: 37px;
+  border-radius: 50px;
+}
+
+.Main{
+  width:calc(100% - 50%) ;
+  height: 800px;
+  background-color: #EDECF1;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow: scroll;
+  scrollbar-width: none;
+}
+
+.Main .main-sec-1{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 8px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.25);
+
+}
+
+.Main .main-sec-1 input{
+  color: #73767B;
+  width: 90%;
+  height: 35px;
+  font-size: 14px;
+  border-radius: 28px;
+  /* padding-top: 8px ; */
+  /* padding-bottom: 8px ; */
+  padding-left: 10px;
+  padding-right: 10px;
+  background-color: #EDECF1;
+  border: none;
+}
+
+.Main .main-sec-1 input:hover{
+  border: none;
+  background-color: #E4E6E9;
+}
+
+.Main .main-sec-1 input:focus{
+   border: none;
+   outline: none;
+}
+
+.userCards{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+ .dpImage{
+   width: 40px;
+  height: 40px;
+  border-radius: 50px;
+}
+
+.userCards .userCard-sec1{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 10px;
+  padding: 10px 8px;
+}
+
+.userCards p{
+  padding-left: 10px;
+}
+
+.contImg{
+  padding-top: 10px;
+  padding-bottom: 0px;
+  width: 100%;
+}
+
+
