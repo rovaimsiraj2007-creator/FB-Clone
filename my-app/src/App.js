@@ -4,7 +4,7 @@ import Header from "./components/Header";
 import LeftAside from "./components/LeftAside";
 import Main from "./components/Main";
 import RightAside from "./components/RightAside";
-import Footer from "./components/Footer";
+// import Footer from "./components/Footer";
 
 
 
